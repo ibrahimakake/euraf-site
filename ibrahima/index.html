@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ibrahima Kake - Euraf Consult</title>
+<meta name="description" content="Ibrahima Kake, Managing Director d'Euraf Consult. Négoce, export et distribution, Maroc et Afrique de l'Ouest.">
+<meta property="og:title" content="Ibrahima Kake - Euraf Consult">
+<meta property="og:description" content="Managing Director. Négoce, export et distribution, Maroc et Afrique de l'Ouest.">
+<meta property="og:image" content="https://eurafconsult.com/assets/photos/ibrahima-avatar.jpg">
+<meta name="theme-color" content="#0F1E36">
+<link rel="icon" href="../assets/euraf-icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<style>
+@font-face{font-family:"Geist";src:url(../assets/fonts/geist-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Geist";src:url(../assets/fonts/geist-latin-ext-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-024F,U+0152-0153,U+1E00-1EFF}
+:root{
+  --ink:#0F1E36;      /* bleu nuit */
+  --navy:#1F3864;     /* bleu Euraf */
+  --orange:#EA8C2B;   /* accent Euraf */
+  --muted:#6B7689;
+  --line:#E7EAF0;
+  --soft:#F4F6F9;
+  --bg:#FFFFFF;
+  --wa:#1FA855;
+}
+*{box-sizing:border-box;margin:0}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+html{-webkit-text-size-adjust:100%}
+body{background:#E9EDF3;color:var(--ink);font-family:"Geist",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--orange);outline-offset:3px;border-radius:10px}
+.card{max-width:440px;margin:0 auto;min-height:100vh;background:var(--bg);position:relative;padding-bottom:110px}
+@media (min-width:480px){.card{margin:24px auto;min-height:auto;border-radius:28px;overflow:hidden;box-shadow:0 30px 80px rgba(15,30,54,.18)}}
+
+/* ----- couverture ----- */
+.cover{position:relative;height:440px;background:var(--ink);overflow:hidden}
+.cover img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+.cover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,30,54,.6) 0%,rgba(15,30,54,0) 26%,rgba(15,30,54,0) 48%,rgba(15,30,54,.92) 100%)}
+.top{position:absolute;top:18px;left:18px;right:18px;display:flex;align-items:center;justify-content:space-between;z-index:2}
+.logo{display:flex;align-items:center;gap:10px;color:#fff}
+.logo img{width:32px;height:32px}
+.logo b{font-weight:700;font-size:14px;letter-spacing:.08em;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+.lang{display:flex;background:rgba(255,255,255,.14);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:999px;padding:3px}
+.lang button{background:none;border:0;color:rgba(255,255,255,.8);font:600 12px "Geist",sans-serif;padding:5px 10px;border-radius:999px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:#fff;color:var(--ink)}
+.who{position:absolute;left:24px;right:24px;bottom:26px;z-index:2;color:#fff}
+.who h1{font-size:36px;line-height:1.05;font-weight:700;letter-spacing:-.025em}
+.who p{margin-top:8px;font-size:15px;color:rgba(255,255,255,.82);display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.who p i{width:4px;height:4px;border-radius:50%;background:var(--orange);display:inline-block}
+
+/* ----- actions rapides ----- */
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:22px 20px 6px}
+.q{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:12.5px;font-weight:500;color:var(--muted)}
+.q span.ic{width:58px;height:58px;border-radius:18px;background:var(--soft);display:grid;place-items:center;transition:transform .15s,background .15s}
+.q:hover span.ic{background:#EBEFF5}
+.q:active span.ic{transform:scale(.94)}
+.q svg{width:24px;height:24px;stroke:var(--ink);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.q.wa span.ic{background:var(--wa)}
+.q.wa svg{stroke:none;fill:#fff}
+
+/* ----- présentation ----- */
+.bio{margin:20px 20px 0;padding:18px 20px;border-radius:20px;background:var(--soft);font-size:15px;color:#3C4659;line-height:1.55}
+.bio b{color:var(--ink);font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.tags span{font-size:12.5px;font-weight:500;padding:5px 11px;border-radius:999px;background:#fff;color:var(--navy);border:1px solid var(--line)}
+
+/* ----- coordonnées ----- */
+.list{margin:22px 20px 0}
+.list h2{font-size:12.5px;font-weight:600;color:var(--muted);margin:0 4px 6px}
+.row{display:flex;align-items:center;gap:14px;padding:14px 4px;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row small{display:block;font-size:12.5px;color:var(--muted)}
+.row b{display:block;font-weight:500;font-size:15.5px;overflow-wrap:anywhere}
+.row .t{flex:1;min-width:0}
+.row .go{width:18px;height:18px;stroke:#B3BAC6;fill:none;stroke-width:2;flex:none}
+.av{position:relative;width:46px;height:46px;border-radius:50%;background:var(--navy);display:grid;place-items:center;color:#fff;font-weight:600;font-size:15px;letter-spacing:.02em;overflow:hidden;flex:none}
+.av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.row.person b{font-weight:600}
+.row.person .tag{display:inline-block;margin-top:3px;font-size:11.5px;font-weight:500;color:var(--navy);background:var(--soft);border-radius:999px;padding:2px 9px}
+.row.person{gap:10px}
+.pmain{display:flex;align-items:center;gap:13px;flex:1;min-width:0}
+.act{width:40px;height:40px;border-radius:13px;background:var(--soft);display:grid;place-items:center;flex:none;transition:transform .15s}
+.act:active{transform:scale(.93)}
+.act svg{width:19px;height:19px;stroke:var(--ink);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.act.wa{background:var(--wa)}
+.act.wa svg{stroke:none;fill:#fff}
+
+/* ----- bas ----- */
+.foot{margin:26px 20px 0;font-size:12px;color:var(--muted);text-align:center;line-height:1.6}
+.foot a{color:var(--navy);font-weight:600}
+
+/* ----- barre fixe ----- */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:10;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(180deg,rgba(255,255,255,0),#fff 35%);display:flex;justify-content:center}
+.bar .in{width:100%;max-width:408px;display:flex;gap:10px}
+.save{flex:1;display:flex;align-items:center;justify-content:center;gap:10px;height:56px;border-radius:18px;background:var(--ink);color:#fff;font-weight:600;font-size:16px;box-shadow:0 10px 24px rgba(15,30,54,.25)}
+.save svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round}
+.share{width:56px;height:56px;border-radius:18px;border:1px solid var(--line);background:#fff;display:grid;place-items:center;cursor:pointer}
+.share svg{width:22px;height:22px;stroke:var(--ink);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:20}
+.toast.on{opacity:1}
+
+/* entrée douce au chargement */
+.who,.quick{animation:rise .6s cubic-bezier(.2,.7,.2,1) both}
+.quick{animation-delay:.08s}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<main class="card">
+  <header class="cover">
+    <img src="../assets/photos/ibrahima.jpg" alt="Ibrahima Kake">
+    <div class="top">
+      <a class="logo" href="../"><img src="../assets/euraf-icon-light.svg" alt="" width="32" height="32"><b>EURAF CONSULT</b></a>
+      <div class="lang" role="group" aria-label="Langue">
+        <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+    <div class="who">
+      <h1>Ibrahima Kake</h1>
+      <p><span>Managing Director</span><i></i><span>Euraf Consult</span></p>
+    </div>
+  </header>
+
+  <nav class="quick" aria-label="Actions">
+    <a class="q wa" id="wa" href="https://wa.me/212696561451" target="_blank" rel="noopener">
+      <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg></span>WhatsApp</a>
+    <a class="q" href="tel:+212696561451"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg></span><span data-i18n="call">Appeler</span></a>
+    <a class="q" href="mailto:contact@eurafconsult.com"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 8l9 6 9-6"/></svg></span>Email</a>
+    <a class="q" href="../"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></span><span data-i18n="site">Site web</span></a>
+  </nav>
+
+  <section class="bio">
+    <p data-i18n="about"><b>Euraf Consult</b> achète pour les entreprises, les grossistes et les distributeurs auprès de fabricants vérifiés, et livre la Guinée et l'Afrique de l'Ouest.</p>
+    <div class="tags">
+      <span data-i18n="t1">Bâtiment</span><span data-i18n="t2">Vêtements de travail et EPI</span><span data-i18n="t3">Agroalimentaire</span><span data-i18n="t4">Distribution</span>
+    </div>
+  </section>
+
+  <section class="list">
+    <h2 data-i18n="coord">Coordonnées</h2>
+    <a class="row" href="tel:+212696561451"><span class="t"><small data-i18n="ma1">Maroc · WhatsApp</small><b>+212 696-56-14-51</b></span><svg class="go" viewBox="0 0 16 16"><path d="M6 3l5 5-5 5"/></svg></a>
+    <a class="row" href="tel:+212704439972"><span class="t"><small data-i18n="ma2">Maroc · Bureau</small><b>+212 704-43-99-72</b></span><svg class="go" viewBox="0 0 16 16"><path d="M6 3l5 5-5 5"/></svg></a>
+    <div class="row person"><a class="pmain" href="../oumar/"><span class="av"><b>OK</b><img src="../assets/photos/oumar-avatar.jpg" alt="" onerror="this.remove()"></span><span class="t"><small data-i18n="gn">Guinée · Conakry</small><b>Oumar Kake</b><span class="tag" data-i18n="gnr">Voir sa carte</span></span></a><a class="act wa" href="https://wa.me/224610723382" target="_blank" rel="noopener" aria-label="WhatsApp Oumar Kake"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg></a><a class="act" href="tel:+224610723382" aria-label="Appeler Oumar Kake"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg></a></div>
+    <a class="row" href="mailto:contact@eurafconsult.com"><span class="t"><small>Email</small><b>contact@eurafconsult.com</b></span><svg class="go" viewBox="0 0 16 16"><path d="M6 3l5 5-5 5"/></svg></a>
+    <a class="row" href="https://www.google.com/maps/search/?api=1&query=26+Avenue+Mers+Sultan+Casablanca" target="_blank" rel="noopener"><span class="t"><small data-i18n="adr">Bureau</small><b>26 Avenue Mers Sultan, Casablanca</b></span><svg class="go" viewBox="0 0 16 16"><path d="M6 3l5 5-5 5"/></svg></a>
+  </section>
+
+  <p class="foot">Euraf Consult SARL AU · RC 525449 · ICE 002933289000048<br><a href="../" data-i18n="visit">Découvrir Euraf</a></p>
+</main>
+
+<div class="bar"><div class="in">
+  <a class="save" href="ibrahima-kake.vcf" download="Ibrahima-Kake-Euraf.vcf"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="8" r="4"/><path d="M2 21c0-4 3.6-7 8-7M19 14v6M16 17h6"/></svg><span data-i18n="save">Enregistrer le contact</span></a>
+  <button class="share" id="share" type="button" aria-label="Partager"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button>
+</div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const WA="212696561451";
+const EN={call:"Call",site:"Website",about:"<b>Euraf Consult</b> buys for businesses, wholesalers and distributors from verified manufacturers, and delivers to Guinea and West Africa.",
+t1:"Building",t2:"Workwear and PPE",t3:"Food products",t4:"Distribution",coord:"Contact details",ma1:"Morocco · WhatsApp",ma2:"Morocco · Office",gn:"Guinea · Conakry",gnr:"Open his card",adr:"Office",visit:"Discover Euraf",save:"Save contact",copied:"Link copied"};
+const FR={copied:"Lien copié"};
+document.querySelectorAll("[data-i18n]").forEach(e=>FR[e.dataset.i18n]??=e.innerHTML);
+let lang="fr";
+function setLang(l){lang=l;const d=l==="en"?EN:FR;document.documentElement.lang=l;
+  document.querySelectorAll("[data-i18n]").forEach(e=>{if(d[e.dataset.i18n]!=null)e.innerHTML=d[e.dataset.i18n]});
+  document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===l));
+  const t=l==="en"?"Hello Mr Kake, I got your card.":"Bonjour M. Kake, j'ai eu votre carte.";
+  document.getElementById("wa").href=`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+  try{localStorage.setItem("euraf-lang",l)}catch(e){}}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
+let s=null;try{s=localStorage.getItem("euraf-lang")}catch(e){}
+setLang(s||((navigator.language||"fr").startsWith("fr")?"fr":"en"));
+document.getElementById("share").addEventListener("click",async()=>{
+  if(navigator.share){try{await navigator.share({title:"Ibrahima Kake - Euraf Consult",url:location.href})}catch(e){}return}
+  try{await navigator.clipboard.writeText(location.href);const t=document.getElementById("toast");t.textContent=(lang==="en"?EN:FR).copied;t.classList.add("on");setTimeout(()=>t.classList.remove("on"),1800)}catch(e){}
+});
+</script>
+</body>
+</html>

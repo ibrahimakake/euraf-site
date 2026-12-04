@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Kake;Oumar;;;
+FN:Oumar Kake
+ORG:Euraf Consult SARL AU
+TITLE:Representant Euraf Consult en Guinee
+TEL;TYPE=CELL,VOICE,pref:+224610723382
+EMAIL;TYPE=INTERNET,WORK:oumarkake1@gmail.com
+URL:https://eurafconsult.com/oumar
+ADR;TYPE=WORK:;;26 Avenue Mers Sultan 1er Etage Apt 3;Casablanca;;;Maroc
+NOTE:Negoce\, export et distribution - Maroc\, Guinee\, Afrique de l'Ouest
+END:VCARD
