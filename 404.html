@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page introuvable - Euraf Consult</title>
+<link rel="icon" href="/assets/euraf-icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..800&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#1F3864;--navy-2:#162B4D;--ink:#16294A;--orange:#EA8C2B;--steel:#55657A;--mist:#EEF2F7;--rule:#D5DCE6;--white:#fff}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Archivo,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--mist);
+       min-height:100vh;display:flex;flex-direction:column}
+  header{background:var(--navy);padding:18px 28px}
+  .brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none}
+  .brand img{width:34px;height:34px;border-radius:8px}
+  .brand b{color:#fff;font-size:17px;font-weight:800;letter-spacing:.08em}
+  main{flex:1;display:flex;align-items:center;justify-content:center;padding:56px 24px}
+  .box{max-width:620px;text-align:center}
+  .code{font-size:13px;font-weight:800;letter-spacing:.18em;color:var(--orange);margin-bottom:14px}
+  h1{font-size:clamp(30px,5vw,44px);font-weight:800;line-height:1.1;margin-bottom:16px}
+  p{color:var(--steel);font-size:17px;line-height:1.55;margin-bottom:28px}
+  .liens{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-bottom:34px}
+  .btn{display:inline-flex;align-items:center;gap:9px;padding:13px 22px;border-radius:999px;
+       text-decoration:none;font-weight:700;font-size:15.5px;border:1px solid transparent;transition:transform .2s ease}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-navy{background:var(--navy);color:#fff}
+  .btn-ghost{background:#fff;color:var(--navy);border-color:var(--rule)}
+  .btn svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+  .raccourcis{border-top:1px solid var(--rule);padding-top:22px}
+  .raccourcis span{display:block;font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--steel);margin-bottom:12px}
+  .raccourcis a{display:inline-block;white-space:nowrap;color:var(--navy);text-decoration:none;font-weight:600;font-size:15px;margin:0 11px;line-height:2.1;border-bottom:1px solid var(--rule)}
+  .raccourcis a:hover{border-color:var(--orange)}
+  footer{background:var(--navy-2);color:#9FB0C8;text-align:center;padding:18px;font-size:12.5px;line-height:1.7}
+</style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="/">
+      <img src="/assets/euraf-icon.svg" alt="">
+      <b>EURAF CONSULT</b>
+    </a>
+  </header>
+
+  <main>
+    <div class="box">
+      <div class="code">ERREUR 404</div>
+      <h1>Cette page n'existe pas</h1>
+      <p>Le lien est peut-être incomplet, ou la page a changé d'adresse. Dites-nous ce que vous cherchiez, nous vous répondrons.</p>
+
+      <div class="liens">
+        <a class="btn btn-navy" href="/produits/">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></svg>
+          Voir nos produits
+        </a>
+        <a class="btn btn-ghost" href="/">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>
+          Retour à l'accueil
+        </a>
+      </div>
+
+      <div class="raccourcis">
+        <span>OU ALLER DIRECTEMENT À</span>
+        <a href="/activites/">Nos activités</a>
+        <a href="/secteurs/">Secteurs</a>
+        <a href="/engagements/">Nos engagements</a>
+        <a href="/equipe/">Équipe</a>
+        <a href="/faq/">Questions fréquentes</a>
+        <a href="/#contact">Contact</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    EURAF CONSULT SARL AU - 26 Avenue Mers Sultan, Casablanca<br>
+    RC 525449 · ICE 002933289000048 · IF 51612673
+  </footer>
+</body>
+</html>

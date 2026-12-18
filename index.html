@@ -7,14 +7,14 @@
 <meta name="description" content="Euraf Consult achète auprès de fabricants vérifiés et revend aux entreprises. Nous contrôlons la marchandise et organisons l'export. Aujourd'hui du Maroc vers la Guinée et l'Afrique de l'Ouest.">
 <meta property="og:title" content="Euraf Consult - Négoce international et approvisionnement">
 <meta property="og:description" content="Le bon produit, livré jusqu'à vous. Du Maroc vers la Guinée et l'Afrique de l'Ouest.">
-<meta property="og:image" content="https://images.unsplash.com/photo-1606185540834-d6e7483ee1a4?auto=format&fit=crop&w=1200&h=630&q=75">
+<meta property="og:image" content="https://eurafconsult.com/assets/photos/terrain-6.jpg">
 <meta name="theme-color" content="#1F3864">
 <link rel="icon" href="assets/euraf-icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://images.unsplash.com">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/pages.css">
 <style>
 :root{
   --navy:#1F3864;      /* couleur de marque */
@@ -50,10 +50,10 @@ p{margin:0}
 .brand img{width:38px;height:38px}
 .brand b{font-weight:800;font-size:17px;letter-spacing:.06em;font-variation-settings:"wdth" 120;white-space:nowrap}
 .brand small{display:block;font-size:12px;color:#B9C6D8;font-weight:500;line-height:1.1;white-space:nowrap}
-.nav{display:flex;gap:22px;margin-left:auto}
+.nav{display:flex;gap:17px;margin-left:auto;align-items:center;padding-left:28px}
 .nav a{text-decoration:none;font-size:15px;color:#D8E1EC;font-weight:500;white-space:nowrap}
 .nav a:hover{color:var(--white)}
-.lang{display:flex;border:1px solid #3E5680;border-radius:999px;overflow:hidden}
+.lang{display:flex;border:1px solid #3E5680;border-radius:999px;overflow:hidden;flex:none}
 .lang button{background:none;border:0;color:#B9C6D8;font:600 13px "Archivo",sans-serif;padding:6px 11px;cursor:pointer}
 .lang button[aria-pressed="true"]{background:var(--white);color:var(--navy)}
 .btn{display:inline-flex;align-items:center;gap:10px;border-radius:10px;padding:14px 22px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;line-height:1.2}
@@ -63,8 +63,18 @@ p{margin:0}
 .btn-ghost{color:var(--white);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}
 .btn-ghost:hover{box-shadow:inset 0 0 0 1.5px var(--white)}
 .top .btn{padding:10px 16px;font-size:14px}
-@media (max-width:1240px){.nav{display:none}.top .btn span{display:none}.lang{margin-left:auto}}
-@media (max-width:560px){.top .wrap{gap:12px;height:62px}.brand img{width:34px;height:34px}.brand b{font-size:15px}.brand small{display:none}.top .btn{padding:9px 11px}}
+.burger{display:none;background:none;border:0;padding:8px;cursor:pointer;color:var(--white);margin-left:auto;flex:none}
+.burger svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round}
+@media (max-width:1460px){.brand small{display:none}}
+@media (max-width:1340px){
+  .nav{position:fixed;inset:68px 0 auto;background:var(--navy);flex-direction:column;align-items:stretch;gap:0;padding:8px 24px 20px;margin:0;display:none;max-height:calc(100vh - 68px);overflow:auto;z-index:19}
+  .nav.open{display:flex}
+  .nav a{padding:14px 0;border-bottom:1px solid #35507D;font-size:17px}
+  .nav .btn{margin-top:16px;justify-content:center;border-bottom:0}
+  .burger{display:block}
+  .top .wrap{gap:10px}
+}
+@media (max-width:560px){.top .wrap{gap:12px;height:62px}.nav{inset-block-start:62px}.brand img{width:34px;height:34px}.brand b{font-size:15px}.brand small{display:none}.top .btn{padding:9px 11px}}
 
 /* ---------- hero photo ---------- */
 .hero{position:relative;color:var(--white);min-height:min(88vh,820px);display:flex;align-items:flex-end;background:var(--navy-2)}
@@ -144,20 +154,82 @@ section{padding:104px 0}
 /* ---------- méthode ---------- */
 .method{background:var(--navy);color:var(--white)}
 .method .head p{color:#C9D5E4}
-.duo{display:grid;grid-template-columns:1.3fr 1fr;gap:16px;margin-bottom:56px}
-.duo .ph{border-radius:16px;aspect-ratio:16/10}
-.duo .ph:last-child{aspect-ratio:auto}
+.duo-lead{color:#C9D5E4;font-size:15.5px;max-width:62ch;margin:0 0 18px}
+.duo{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:56px}
+.duo .ph{border-radius:16px;aspect-ratio:4/3}
 .duo figcaption{position:absolute;left:14px;bottom:14px;background:rgba(22,43,77,.86);color:#fff;font-size:13px;padding:5px 11px;border-radius:999px}
-@media (max-width:700px){.duo{grid-template-columns:1fr}.duo .ph:last-child{aspect-ratio:16/10}}
+@media (max-width:980px){.duo{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.duo{grid-template-columns:1fr}.duo .ph{aspect-ratio:16/10}}
 .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);counter-reset:s}
 .steps li{counter-increment:s;padding:0 22px 0 0;position:relative}
 .steps li::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--navy);border:2px solid #8EA0BA;color:var(--white);font-weight:800;font-size:18px;position:relative;z-index:1}
 .steps li:last-child::before{background:var(--orange);border-color:var(--orange)}
+.steps.go li:last-child::before{background:var(--navy);border-color:#8EA0BA}
 .steps li::after{content:"";position:absolute;top:21px;left:44px;right:0;height:2px;background:#4A6290}
 .steps li:last-child::after{display:none}
 .steps h3{font-size:19px;font-weight:800;margin-top:20px;font-variation-settings:"wdth" 105}
 .steps p{font-size:15px;color:#C9D5E4;margin-top:8px}
 @media (max-width:900px){.steps{grid-template-columns:1fr;gap:26px}.steps li{padding:0 0 0 64px;min-height:44px}.steps li::before{position:absolute;left:0;top:0}.steps li::after{top:46px;bottom:-26px;left:21px;right:auto;width:2px;height:auto}.steps h3{margin-top:8px}}
+/* ===== Frise animee : la commande avance d'etape en etape ===== */
+.steps{position:relative;margin-top:58px}
+.steps li::before{transition:none}
+.steps li::after{background:linear-gradient(to right,var(--orange) 50%,#4A6290 50%);background-size:200% 100%;background-position:100% 0}
+
+.st-box{position:absolute;left:22px;top:-42px;width:52px;height:26px;margin-left:-26px;opacity:0;z-index:2;pointer-events:none}
+.st-box svg{width:100%;height:100%;display:block;filter:drop-shadow(0 6px 14px rgba(0,0,0,.35))}
+.st-box .bd{fill:#0E1D38}
+.st-box .bl{stroke:#3C568C;stroke-width:1.6;stroke-linecap:round;fill:none}
+.st-box .bt{fill:var(--orange)}
+
+.steps.go .st-box{animation:st-move 16s cubic-bezier(.45,0,.2,1) infinite}
+.steps.go li::after{animation:st-fill 16s linear infinite}
+.steps.go li:nth-child(2)::before{animation:st-on 16s linear infinite}
+.steps.go li:nth-child(3)::before{animation:st-on 16s linear infinite 1.28s}
+.steps.go li:nth-child(4)::before{animation:st-on 16s linear infinite 3.68s}
+.steps.go li:nth-child(5)::before{animation:st-on 16s linear infinite 6.08s}
+.steps.go li:nth-child(6)::before{animation:st-on 16s linear infinite 8.48s}
+.steps.go li:nth-child(2)::after{animation-delay:0s}
+.steps.go li:nth-child(3)::after{animation-delay:2.4s}
+.steps.go li:nth-child(4)::after{animation-delay:4.8s}
+.steps.go li:nth-child(5)::after{animation-delay:7.2s}
+
+@keyframes st-move{
+  0%{left:22px;opacity:0}
+  3%{opacity:1}
+  9%{left:22px}
+  17%{left:calc(20% + 22px)}  24%{left:calc(20% + 22px)}
+  32%{left:calc(40% + 22px)}  39%{left:calc(40% + 22px)}
+  47%{left:calc(60% + 22px)}  54%{left:calc(60% + 22px)}
+  62%{left:calc(80% + 22px)}  90%{left:calc(80% + 22px);opacity:1}
+  96%{left:calc(80% + 22px);opacity:0}
+  100%{left:22px;opacity:0}
+}
+@keyframes st-fill{
+  0%,7%{background-position:100% 0}
+  22%,92%{background-position:0 0}
+  97%,100%{background-position:100% 0}
+}
+@keyframes st-on{
+  0%,5%{background:var(--navy);border-color:#8EA0BA}
+  9%,88%{background:var(--orange);border-color:var(--orange)}
+  95%,100%{background:var(--navy);border-color:#8EA0BA}
+}
+
+@media (max-width:900px){
+  .st-box{display:none}
+  .steps li::after{background:linear-gradient(to bottom,var(--orange) 50%,#4A6290 50%);background-size:100% 200%;background-position:0 100%}
+  .steps.go li::after{animation:st-fill-v 16s linear infinite}
+  @keyframes st-fill-v{
+    0%,7%{background-position:0 100%}
+    22%,92%{background-position:0 0}
+    97%,100%{background-position:0 100%}
+  }
+}
+@media (prefers-reduced-motion:reduce){
+  .steps.go .st-box{animation:none;opacity:1;left:calc(80% + 22px)}
+  .steps.go li::after{animation:none;background-position:0 0}
+  .steps.go li::before{animation:none;background:var(--orange);border-color:var(--orange)}
+}
 
 
 /* ---------- terrain ---------- */
@@ -232,7 +304,8 @@ textarea{min-height:120px;resize:vertical}
 .coords dd a{text-decoration:none}
 .coords dd a:hover{text-decoration:underline}
 .person{display:flex;gap:14px;align-items:center;padding-bottom:20px;margin-bottom:20px;border-bottom:1px solid var(--rule)}
-.person .av{width:52px;height:52px;border-radius:50%;background:var(--navy);color:var(--white);display:grid;place-items:center;font-weight:800;font-size:18px;flex:none}
+.person .av{width:52px;height:52px;border-radius:50%;background:var(--navy);color:var(--white);display:grid;place-items:center;font-weight:800;font-size:18px;flex:none;position:relative;overflow:hidden}
+.person .av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
 .person b{display:block;font-size:17px}
 .person span{font-size:14px;color:var(--steel)}
 .person a{margin-left:auto;font-size:14px;font-weight:700;color:var(--navy)}
@@ -278,6 +351,28 @@ footer .brand b{color:var(--white)}
 @media (max-width:900px){.partners .wrap{grid-template-columns:1fr;gap:40px}.collage{max-width:460px;width:100%;margin:0 auto;aspect-ratio:1/1.05}.collage .c1{width:68%;height:60%}.collage .c2{top:22%;width:52%;height:44%}.collage .c3{left:12%;width:54%;height:40%}}
 @media (max-width:600px){.offers{grid-template-columns:1fr}}
 </style>
+<script>
+function phFail(img){
+  img.onerror=null;
+  var p=img.closest('.ph')||img.parentElement; if(!p) return;
+  p.classList.add('ph-empty');
+  if(!p.querySelector('.ph-slot')){
+    var d=document.createElement('div'); d.className='ph-slot';
+    d.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.6"/><path d="M21 16l-5-5-5 5-2-2-6 6"/></svg><span></span>';
+    d.querySelector('span').textContent = img.getAttribute('alt') || '';
+    p.appendChild(d);
+  }
+  img.remove();
+}
+</script>
+<style>
+.ph-empty{background:linear-gradient(140deg,#e9eef6,#dde5f0);border:1px solid var(--rule,#D5DCE6);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.ph-empty .ph-slot{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;padding:16px;text-align:center;color:#1F3864;opacity:.68;width:100%;height:100%}
+.ph-empty .ph-slot svg{width:32px;height:32px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.ph-empty .ph-slot span{font-size:12.5px;font-weight:600;line-height:1.35;max-width:210px}
+</style>
+<link rel="stylesheet" href="assets/anim.css">
+<script src="assets/anim.js" defer></script>
 </head>
 <body>
 
@@ -287,29 +382,34 @@ footer .brand b{color:var(--white)}
       <img src="assets/euraf-icon-light.svg" alt="" width="38" height="38">
       <span><b>EURAF CONSULT</b><small data-i18n="tagline">Négoce, export et distribution</small></span>
     </a>
-    <nav class="nav" aria-label="Navigation principale">
-      <a href="#routes" data-i18n="nav0">Nos routes</a>
-      <a href="#activites" data-i18n="nav1">Ce que nous fournissons</a>
-      <a href="#fabricants" data-i18n="nav6">Fournisseurs</a>
-      <a href="#methode" data-i18n="nav2">Comment ça marche</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="produits/" data-i18n="nav1">Produits</a>
+      <a href="activites/" data-i18n="nav7">Activités</a>
+      <a href="secteurs/" data-i18n="nav8">Secteurs</a>
+      <a href="realisations/" data-i18n="nav9">Réalisations</a>
+      <a href="equipe/" data-i18n="nav10">Équipe</a>
+      <a href="engagements/" data-i18n="nav11">Nos engagements</a>
       <a href="#contact" data-i18n="nav4">Contact</a>
+          <a class="btn btn-wa js-wa" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg>
+      <span data-i18n="navq">Demander un devis</span>
+    </a>
     </nav>
     <div class="lang" role="group" aria-label="Langue">
       <button type="button" data-lang="fr" aria-pressed="true">FR</button>
       <button type="button" data-lang="en" aria-pressed="false">EN</button>
     </div>
-    <a class="btn btn-wa js-wa" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.2z"/></svg>
-      <span>WhatsApp</span>
-    </a>
-  </div>
+    </div>
 </header>
 
 <main id="top">
-<!-- ===== HERO ===== PHOTO 1 : navire porte-conteneurs (Unsplash). À terme : remplaçable par une photo de VOS marchandises au port de Casablanca. -->
+<!-- ===== HERO ===== accueil.jpg : photo large, sujet a droite. -->
 <div class="hero">
   <div class="bg">
-    <img src="assets/photos/accueil.jpg" data-fallback="https://images.unsplash.com/photo-1606185540834-d6e7483ee1a4?auto=format&fit=crop&w=1920&q=75" onerror="this.onerror=null;this.src=this.dataset.fallback" alt="Navire porte-conteneurs entrant au port" fetchpriority="high">
+    <img src="assets/photos/accueil.jpg" onerror="phFail(this)" alt="Navire porte-conteneurs entrant au port" fetchpriority="high">
   </div>
   <div class="wrap">
     <h1 data-i18n="h1">Le bon produit, livré jusqu'à vous.</h1>
@@ -387,12 +487,12 @@ footer .brand b{color:var(--white)}
   <div class="wrap">
     <div class="head">
       <h2 data-i18n="s1t">Ce que nous fournissons</h2>
-      <p data-i18n="s1p">Pour les entreprises (BTP, mines, industrie), les grossistes et les distributeurs. Nous travaillons à la commande : vous nous dites ce qu'il vous faut, nous sélectionnons l'usine, nous achetons et nous vous livrons. Votre produit n'est pas dans la liste ? Demandez-nous.</p>
+      <p data-i18n="s1p">Pour les entreprises (BTP, mines, industrie), les grossistes et les distributeurs. Décrivez votre besoin : nous vous remettons une offre ferme - prix, délai, spécifications - et nous prenons en charge l'achat, le contrôle et la livraison. Votre produit n'est pas dans la liste ? Demandez-nous.</p>
     </div>
 
     <div class="build">
       <div class="build-intro">
-        <div class="ph"><img loading="lazy" src="assets/photos/materiaux.jpg" data-fallback="https://images.unsplash.com/photo-1508450859948-4e04fabaa4ea?auto=format&fit=crop&w=900&h=1100&q=72" onerror="this.onerror=null;this.src=this.dataset.fallback" alt="Immeuble en construction"></div>
+        <div class="ph"><img loading="lazy" src="assets/photos/terrain-8.jpg" onerror="phFail(this)" alt="Panneaux sandwich en cours de stockage"></div>
         <h3 data-i18n="b_t">Bâtiment et construction</h3>
         <p data-i18n="b_p">Du gros œuvre aux finitions : matériaux, équipements et outillage pour vos chantiers, sélectionnés auprès de fabricants et de distributeurs reconnus.</p>
       </div>
@@ -402,13 +502,13 @@ footer .brand b{color:var(--white)}
     <div class="sectors three">
       <!-- PHOTO 2 : à remplacer dès que possible par VOS tenues (échantillon validé, porté) -->
       <article class="sector">
-        <div class="ph"><img loading="lazy" src="assets/photos/vetements-travail.jpg" data-fallback="https://images.unsplash.com/photo-1681812508281-7589b75b2e46?auto=format&fit=crop&w=1100&h=733&q=72" onerror="this.onerror=null;this.src=this.dataset.fallback" alt="Ouvrier en veste haute visibilité à bandes réfléchissantes"></div>
+        <div class="ph"><img loading="lazy" src="assets/photos/vetements-travail.jpg" onerror="phFail(this)" alt="Tenues haute visibilite prêtes a expedier"></div>
         <h3 data-i18n="a1t">Vêtements de travail et EPI</h3>
         <p data-i18n="a1p">Tenues de chantier haute visibilité, à votre logo et à vos couleurs. Tailles et quantités adaptées à vos équipes.</p>
         <ul><li data-i18n="a1l1">Chemises bicolores</li><li data-i18n="a1l2">Pantalons cargo</li><li data-i18n="a1l4">Logo brodé</li><li data-i18n="a1l5">Chaussures de sécurité</li><li data-i18n="a1l6">Casques et gants</li><li class="more" data-i18n="more">Et bien plus, sur demande</li></ul>
       </article>
       <article class="sector">
-        <div class="ph"><img loading="lazy" src="assets/photos/agroalimentaire.jpg" data-fallback="https://images.unsplash.com/photo-1783309529339-d0d1905ba3c6?auto=format&fit=crop&w=1100&h=733&q=72" onerror="this.onerror=null;this.src=this.dataset.fallback" alt="Chariot chargé de sacs d'oignons rouges"></div>
+        <div class="ph"><img loading="lazy" src="assets/photos/agroalimentaire.jpg" onerror="phFail(this)" alt="Chariot chargé de sacs d'oignons rouges"></div>
         <h3 data-i18n="a3t">Produits agricoles et agroalimentaires</h3>
         <p data-i18n="a3p">Fruits et légumes, expédiés en conteneur depuis des stations de conditionnement agréées.</p>
         <ul><li data-i18n="a3l1">Oignons</li><li data-i18n="a3l2">Pommes de terre</li><li data-i18n="a3l3">Ail sec</li><li data-i18n="a3l4">Fruits et légumes</li><li class="more" data-i18n="more">Et bien plus, sur demande</li></ul>
@@ -428,13 +528,18 @@ footer .brand b{color:var(--white)}
     <div class="head">
       <h2 data-i18n="s2t">Comment ça marche</h2>
       <p data-i18n="s2p">Cinq étapes, et vous savez toujours où en est votre commande.</p>
-    </div>
+</div>
     <!-- PHOTOS 3 et 4 : à remplacer par VOS photos de visite d'atelier et de contrôle d'échantillon -->
-    <div class="duo">
-      <figure class="ph" style="margin:0"><img loading="lazy" src="assets/photos/fabrication.jpg" data-fallback="https://images.unsplash.com/photo-1741176505800-caaa3a52631a?auto=format&fit=crop&w=1300&h=812&q=72" onerror="this.onerror=null;this.src=this.dataset.fallback" alt="Atelier de confection textile"><figcaption data-i18n="cap1">Fabrication</figcaption></figure>
-      <figure class="ph" style="margin:0"><img loading="lazy" src="assets/photos/controle.jpg" data-fallback="https://images.unsplash.com/photo-1742967416231-380e00fb0120?auto=format&fit=crop&w=1000&h=812&q=72" onerror="this.onerror=null;this.src=this.dataset.fallback" alt="Machines à broder, marquage des tenues"><figcaption data-i18n="cap2">Broderie et marquage</figcaption></figure>
+    <p class="duo-lead" data-i18n="duolead">Fabrication, marquage, conditionnement : les étapes que nous suivons sur place, chez le fabricant.</p>
+      <div class="duo">
+      <figure class="ph" style="margin:0"><img loading="lazy" src="assets/photos/fabrication.jpg" onerror="phFail(this)" alt="Atelier de confection textile"><figcaption data-i18n="cap1">Fabrication</figcaption></figure>
+      <figure class="ph" style="margin:0"><img loading="lazy" src="assets/photos/controle.jpg" onerror="phFail(this)" alt="Machines à broder, marquage des tenues"><figcaption data-i18n="cap2">Broderie et marquage</figcaption></figure><figure class="ph" style="margin:0"><img loading="lazy" src="assets/photos/terrain-9.jpg" onerror="phFail(this)" alt="Couronnes de câbles conditionnées sur palettes"><figcaption data-i18n="mc3">Conditionnement avant départ</figcaption></figure>
     </div>
     <ol class="steps">
+        <span class="st-box" aria-hidden="true">
+          <svg viewBox="0 0 52 26"><rect class="bd" x="0" y="0" width="52" height="26" rx="3"/><path class="bl" d="M9 4v18M17 4v18M25 4v18M33 4v18M41 4v18"/><rect class="bt" x="0" y="0" width="52" height="3.4" rx="1.7"/></svg>
+        </span>
+        
       <li><h3 data-i18n="m1t">Votre besoin</h3><p data-i18n="m1p">Une photo, la quantité, le délai et le lieu de livraison suffisent pour commencer.</p></li>
       <li><h3 data-i18n="m2t">Devis</h3><p data-i18n="m2p">Nous consultons plusieurs fabricants vérifiés et vous remettons notre prix, tout compris.</p></li>
       <li><h3 data-i18n="m3t">Échantillon</h3><p data-i18n="m3p">Vous validez un échantillon avant toute production en série.</p></li>
@@ -451,7 +556,7 @@ footer .brand b{color:var(--white)}
       <h2 data-i18n="t_t">Sur le terrain</h2>
       <p data-i18n="t_p">Usines, ateliers, entrepôts : nous allons voir les produits de près avant de les proposer.</p>
     </div>
-    <div class="tgrid"><figure class="tf"><img loading="lazy" src="assets/photos/terrain-1.jpg" alt="Câble de terre"><figcaption data-i18n="tc1">Câble de terre</figcaption></figure><figure class="tf"><img loading="lazy" src="assets/photos/terrain-2.jpg" alt="Jeu de barres en cuivre"><figcaption data-i18n="tc2">Jeu de barres en cuivre</figcaption></figure><figure class="tf"><img loading="lazy" src="assets/photos/terrain-3.jpg" alt="Connexions de tableau"><figcaption data-i18n="tc3">Connexions de tableau</figcaption></figure><figure class="tf"><img loading="lazy" src="assets/photos/terrain-4.jpg" alt="Cellule moyenne tension"><figcaption data-i18n="tc4">Cellule moyenne tension</figcaption></figure><figure class="tf"><img loading="lazy" src="assets/photos/terrain-5.jpg" alt="Portes en bois"><figcaption data-i18n="tc5">Portes en bois</figcaption></figure><figure class="tf"><img loading="lazy" src="assets/photos/terrain-6.jpg" alt="Atelier d'assemblage"><figcaption data-i18n="tc6">Atelier d'assemblage</figcaption></figure><figure class="tf"><img loading="lazy" src="assets/photos/terrain-7.jpg" alt="Châssis aluminium"><figcaption data-i18n="tc7">Châssis aluminium</figcaption></figure><figure class="tf"><img loading="lazy" src="assets/photos/terrain-8.jpg" alt="Panneaux sandwich"><figcaption data-i18n="tc8">Panneaux sandwich</figcaption></figure><figure class="tf"><img loading="lazy" src="assets/photos/terrain-9.jpg" alt="Tubes et gaines"><figcaption data-i18n="tc9">Tubes et gaines</figcaption></figure></div>
+    <div class="tgrid"><figure class="tf"><img loading="lazy" src="assets/photos/terrain-1.jpg" alt="Câble de terre"><figcaption data-i18n="tc1">Câble de terre</figcaption></figure><figure class="tf"><img loading="lazy" src="assets/photos/terrain-2.jpg" alt="Jeu de barres en cuivre"><figcaption data-i18n="tc2">Jeu de barres en cuivre</figcaption></figure><figure class="tf"><img loading="lazy" src="assets/photos/terrain-4.jpg" alt="Cellule moyenne tension"><figcaption data-i18n="tc4">Cellule moyenne tension</figcaption></figure><figure class="tf"><img loading="lazy" src="assets/photos/terrain-5.jpg" alt="Portes en bois"><figcaption data-i18n="tc5">Portes en bois</figcaption></figure><figure class="tf"><img loading="lazy" src="assets/photos/terrain-6.jpg" alt="Atelier d'assemblage"><figcaption data-i18n="tc6">Atelier d'assemblage</figcaption></figure></div>
   </div>
 </section>
 
@@ -483,13 +588,13 @@ footer .brand b{color:var(--white)}
   </div>
 </section>
 
-<!-- ===== FOURNISSEURS ET FABRICANTS ===== PHOTOS : assets/photos/fournisseurs-1.jpg (chantier), fournisseurs-2.jpg (textile), fournisseurs-3.jpg (agro) -->
+<!-- ===== FOURNISSEURS ET FABRICANTS ===== -->
 <section class="partners" id="fabricants">
   <div class="wrap">
     <div class="collage">
-      <div class="c c1"><img loading="lazy" src="assets/photos/fournisseurs-1.jpg" data-fallback="https://images.unsplash.com/photo-1621355254227-14b1001a91c9?auto=format&fit=crop&w=1000&q=72" onerror="this.onerror=null;this.src=this.dataset.fallback" alt="Chantier et matériaux de construction"></div>
-      <div class="c c2"><img loading="lazy" src="assets/photos/fournisseurs-2.jpg" data-fallback="https://images.unsplash.com/photo-1741176505800-caaa3a52631a?auto=format&fit=crop&w=800&q=72" onerror="this.onerror=null;this.src=this.dataset.fallback" alt="Atelier de confection textile"></div>
-      <div class="c c3"><img loading="lazy" src="assets/photos/fournisseurs-3.jpg" data-fallback="https://images.unsplash.com/photo-1783309529339-d0d1905ba3c6?auto=format&fit=crop&w=800&q=72" onerror="this.onerror=null;this.src=this.dataset.fallback" alt="Produits agricoles en sacs"></div>
+      <div class="c c1"><img loading="lazy" src="assets/photos/fabricant-chantier.jpg" onerror="phFail(this)" alt="Fabricant de materiaux de construction"></div>
+      <div class="c c2"><img loading="lazy" src="assets/photos/fabricant-textile.jpg" onerror="phFail(this)" alt="Atelier de confection partenaire"></div>
+      <div class="c c3"><img loading="lazy" src="assets/photos/fournisseurs-3.jpg" onerror="phFail(this)" alt="Produits agricoles en sacs"></div>
     </div>
     <div>
       <h2 data-i18n="p_t">Fournisseurs et fabricants : travaillons ensemble</h2>
@@ -523,7 +628,7 @@ footer .brand b{color:var(--white)}
 
 <!-- ===== VISION ===== PHOTO 6 : entrepôt (illustration de l'ambition) -->
 <section class="vision" id="vision">
-  <div class="bg"><img loading="lazy" src="assets/photos/vision.jpg" data-fallback="https://images.unsplash.com/photo-1709804945989-c8be542e04db?auto=format&fit=crop&w=1920&q=70" onerror="this.onerror=null;this.src=this.dataset.fallback" alt=""></div>
+  <div class="bg ph"><img loading="lazy" src="assets/photos/vision.jpg" onerror="phFail(this)" alt=""></div>
   <div class="wrap">
     <div>
       <h2 data-i18n="s4t" style="margin-bottom:28px">Notre cap</h2>
@@ -589,13 +694,13 @@ footer .brand b{color:var(--white)}
     </div>
     <aside class="coords" aria-labelledby="coordT">
       <div class="person">
-        <div class="av" aria-hidden="true">IK</div>
+        <div class="av" aria-hidden="true"><img src="assets/photos/ibrahima-avatar.jpg" alt="" onerror="this.remove()">IK</div>
         <div><b>Ibrahima Kake</b><span>Managing Director</span></div>
         <a href="ibrahima/" data-i18n="card">Carte de visite</a>
       </div>
       <h3 id="coordT" data-i18n="coord">Coordonnées</h3>
       <dl>
-        <div><dt data-i18n="c1">Maroc</dt><dd><a href="tel:+212704439972">+212 704-43-99-72</a><br><a href="tel:+212696561451">+212 696-56-14-51</a></dd></div>
+        <div><dt data-i18n="c1">Maroc</dt><dd><a href="tel:+212704439972">+212 704-43-99-72</a><br><a href="tel:+212696561451">+212 696-56-14-51</a> <small style="color:var(--steel);font-size:13px">WhatsApp</small></dd></div>
         <div><dt data-i18n="c2">Guinée · Notre correspondant</dt><dd><a href="tel:+224610723382">+224 610-72-33-82</a></dd></div>
         <div><dt>Email</dt><dd><a href="mailto:contact@eurafconsult.com">contact@eurafconsult.com</a></dd></div>
         <div><dt data-i18n="c3">Adresse</dt><dd><a href="https://www.google.com/maps/search/?api=1&query=26+Avenue+Mers+Sultan+Casablanca" target="_blank" rel="noopener">26 Avenue Mers Sultan, 1er étage, apt 3<br>Casablanca, Maroc</a></dd></div>
@@ -615,6 +720,14 @@ footer .brand b{color:var(--white)}
       <span>© <span id="yr">2026</span> Euraf Consult</span>
     </div>
   </div>
+  <div class="wrap" style="padding-top:18px">
+    <div class="flinks" style="display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px">
+      <a href="faq/" data-i18n="fn1" style="color:#AFC0D6;text-decoration:none">FAQ</a>
+      <a href="a-propos/" data-i18n="fn2" style="color:#AFC0D6;text-decoration:none">Vision et mission</a>
+      <a href="mentions-legales/" data-i18n="fn3" style="color:#AFC0D6;text-decoration:none">Mentions légales</a>
+      <a href="confidentialite/" data-i18n="fn4" style="color:#AFC0D6;text-decoration:none">Confidentialité</a>
+    </div>
+  </div>
 </footer>
 
 <script>
@@ -623,6 +736,24 @@ const WA = "212696561451";
 const MAIL = "contact@eurafconsult.com";
 
 const EN = {
+  "duolead":"Production, marking, packing: the stages we follow on site, at the manufacturer's.",
+  "ch1":"Your need",
+  "ch2":"Quotation",
+  "ch3":"Sample",
+  "ch4":"Production and inspection",
+  "ch5":"Export and delivery",
+  fn4:"Privacy",
+  fn3:"Legal notice",
+  fn2:"Vision and mission",
+  fn1:"FAQ",
+  navq:"Request a quote",
+  nav4:"Contact",
+  nav11:"Our commitments",
+  nav10:"Team",
+  nav9:"Case studies",
+  nav8:"Sectors",
+  nav7:"Services",
+  nav1:"Products",
   tagline:"Trading, export and distribution",
   t_t:"On the ground",t_p:"Factories, workshops, warehouses: we see the products up close before offering them.",tc1:"Earthing cable",tc2:"Copper busbars",tc3:"Panel connections",tc4:"Medium-voltage cell",tc5:"Wooden doors",tc6:"Assembly workshop",tc7:"Aluminium frames",tc8:"Sandwich panels",tc9:"Pipes and conduits",
   b_t:"Building and construction",b_p:"From structural work to finishing: materials, equipment and tools for your sites, selected from established manufacturers and distributors.",d_gros:"Structural work",e_gros:"Cement, rebar, blocks, admixtures",d_etan:"Waterproofing and insulation",e_etan:"Membranes, insulation, technical mortars",d_plat:"Plaster and partitions",e_plat:"Plasterboard, framing, false ceilings",d_menu:"Joinery and closures",e_menu:"Aluminium, PVC, wood, doors, windows",d_rev:"Tiles, coverings and decoration",e_rev:"Tiles, wall tiles, marble, floors, lighting",d_pein:"Paint and finishing",e_pein:"Paints, plasters, varnishes",d_sani:"Sanitaryware and plumbing",e_sani:"Taps, pipes, fittings, sanitary fixtures",d_clim:"Air conditioning and ventilation",e_clim:"AC units, ventilation, extraction",d_elec:"Electrical and lighting",e_elec:"Cables, switchgear, panels, lighting",d_ener:"Renewable energy",e_ener:"Solar panels, inverters, solar water heaters",d_quin:"Hardware and tools",e_quin:"Locks, fixings, tools, small site equipment",d_more:"Another product?",e_more:"Ask us: we can supply it.",a1l6:"Helmets and gloves",o_t:"Another need?",o_p:"Equipment, materials or goods: if a serious manufacturer makes it, we can buy it, inspect it and deliver it to you.",o_cta:"Describe my need",
@@ -650,7 +781,7 @@ const EN = {
   r1t:"Today",r1p:"From Morocco to Guinea and West Africa: workwear, building materials, agricultural products, site supplies.",
   r2t:"Next steps",r2p:"Sourcing in Turkey, China and Europe, delivered to West Africa, and to Morocco for Moroccan businesses.",
   n_eu:"Europe",n_tr:"Turkey",n_cn:"China",n_ma:"Morocco",n_wa:"West Africa",n_gn:"Guinea first",lg1:"Today",lg2:"Next",
-  s1t:"What we supply",s1p:"For businesses (construction, mining, industry), wholesalers and distributors. We work to order: tell us what you need, we select the factory, we buy, and we deliver to you. Your product is not listed? Just ask.",
+  s1t:"What we supply",s1p:"For businesses (construction, mining, industry), wholesalers and distributors. Describe what you need: we come back with a firm offer - price, lead time, specifications - and we take care of the purchase, the inspection and the delivery. Your product is not listed? Just ask.",
   a1t:"Workwear and PPE",a1p:"High-visibility site uniforms with your logo and colours. Sizes and quantities matched to your teams.",
   a1l1:"Two-tone shirts",a1l2:"Cargo trousers",a1l3:"Reflective tape",a1l4:"Embroidered logo",a1l5:"Safety shoes",
   a2t:"Building materials and finishing",a2p:"Materials and finishes for your sites, selected from established manufacturers and distributors.",
@@ -739,6 +870,23 @@ document.getElementById("mailBtn").addEventListener("click",()=>{
   location.href=`mailto:${MAIL}?subject=${encodeURIComponent(s)}&body=${encodeURIComponent(m)}`;
 });
 document.getElementById("yr").textContent = new Date().getFullYear();
+</script>
+<script>
+(function(){
+  var b=document.querySelector(".burger"), n=document.getElementById("nav");
+  if(!b||!n) return;
+  b.addEventListener("click",function(){
+    var o=n.classList.toggle("open"); b.setAttribute("aria-expanded",String(o));
+  });
+  n.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){
+    n.classList.remove("open"); b.setAttribute("aria-expanded","false");
+  });});
+})();
+
+
+(function(){var f=document.querySelector(".steps");if(!f)return;
+if("IntersectionObserver" in window){new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){f.classList.add("go");o.disconnect()}})},{threshold:.25}).observe(f)}else f.classList.add("go");
+setTimeout(function(){f.classList.add("go")},6000);})();
 </script>
 </body>
 </html>
