@@ -302,6 +302,8 @@ section{padding:104px 0}
 .faq summary::after{content:"";position:absolute;right:6px;top:50%;width:12px;height:12px;border-right:2.5px solid var(--orange);border-bottom:2.5px solid var(--orange);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
 .faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
 .faq details p{color:var(--steel);padding:0 0 22px;max-width:66ch}
+  .faq-more{margin-top:22px}
+  .faq-more a{color:var(--navy);font-weight:700;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--orange)}
 
 /* ---------- contact ---------- */
 .contact{background:var(--mist)}
@@ -604,9 +606,9 @@ function phFail(img){
     </div>
     <div>
       <h2 data-i18n="s6t" style="margin-bottom:28px">Qui est derrière Euraf</h2>
-      <blockquote data-i18n="fq">« Je visite les ateliers, je compare les prix et je vérifie les échantillons moi-même. Mon travail, c'est que vous receviez exactement ce que vous avez commandé. »</blockquote>
+      <blockquote data-i18n="fq">« Nous contrôlons chaque marchandise avant son départ, et vous validez un échantillon dès qu'il y a fabrication. »</blockquote>
       <p class="who">Ibrahima Kake<span data-i18n="frole">Fondateur et gérant, Euraf Consult</span></p>
-      <div class="bio" data-i18n="fbio"><p>Originaire de Guinée, il grandit dans une famille qui dirige une entreprise de BTP et de travaux publics depuis plus de 26 ans. Il connaît de l'intérieur ce qu'un chantier attend d'une livraison : les délais, les quantités justes, et ce qui se passe quand la marchandise n'est pas conforme.</p><p>Arrivé au Maroc comme étudiant, il y est resté et a passé des années à comprendre son tissu industriel - qui fabrique quoi, à quel prix, avec quelle régularité.</p><p>Euraf Consult est né de ces deux côtés : savoir ce dont l'Afrique de l'Ouest a besoin, et savoir où le trouver au Maroc.</p></div>
+      <div class="bio" data-i18n="fbio"><p>Originaire de Guinée, il grandit dans une famille qui dirige une entreprise de BTP et de travaux publics depuis plus de 26 ans. Il connaît de l'intérieur ce qu'un chantier attend d'une livraison : les délais, les quantités justes, et ce qui se passe quand la marchandise n'est pas conforme.</p><p>Arrivé au Maroc comme étudiant, il y est resté et a passé des années à comprendre son tissu industriel - qui fabrique quoi, à quel prix, avec quelle régularité.</p><p>Euraf Consult est né de ces deux côtés : savoir ce dont l'Afrique de l'Ouest a besoin, et savoir où l'acheter au Maroc.</p></div>
     </div>
   </div>
 </section>
@@ -671,12 +673,13 @@ function phFail(img){
   <div class="wrap">
     <div class="head"><h2 data-i18n="s7t">Questions fréquentes</h2></div>
     <div class="faq">
-      <details><summary data-i18n="q1">Quelle quantité minimum faut-il commander ?</summary><p data-i18n="a1">Elle dépend du produit et du fabricant. Nous l'indiquons clairement dans chaque devis, et nous cherchons le fabricant adapté à votre volume.</p></details>
-      <details><summary data-i18n="q2">Comment se passe le paiement ?</summary><p data-i18n="a2">Les conditions sont écrites dans chaque devis. En général : un acompte à la commande et le solde avant l'expédition.</p></details>
-      <details><summary data-i18n="q3">Quels sont les délais ?</summary><p data-i18n="a3">Ils dépendent du produit, de la quantité et du transport. Nous vous donnons un délai par écrit avec le devis, puis nous vous tenons informé à chaque étape.</p></details>
-      <details><summary data-i18n="q4">Pouvez-vous mettre notre logo sur les tenues ?</summary><p data-i18n="a4">Oui, en broderie ou en impression. Vous validez d'abord un échantillon avec votre logo avant la production.</p></details>
-      <details><summary data-i18n="q5">Livrez-vous ailleurs qu'en Guinée ?</summary><p data-i18n="a5">Oui, nous étudions chaque demande pour l'Afrique de l'Ouest. Nous développons aussi les achats en Turquie, en Chine et en Europe, y compris pour des entreprises installées au Maroc.</p></details>
+      <details><summary data-i18n="q1">Comment demander un prix ?</summary><p data-i18n="a1">Sur WhatsApp ou par le formulaire, avec le produit, la quantité approximative, le lieu de livraison et le délai souhaité. Une photo ou une référence suffit pour commencer, et nous vous donnons une date de réponse dès votre demande.</p></details>
+      <details><summary data-i18n="q2">Comment se passe le paiement ?</summary><p data-i18n="a2">Par virement bancaire ou par chèque, sur le compte d'Euraf Consult au Maroc : un acompte à la commande, le solde avant expédition. Nous n'acceptons aucun règlement en espèces, pour que chaque opération reste traçable des deux côtés.</p></details>
+      <details><summary data-i18n="q3">Et si la marchandise ne correspond pas ?</summary><p data-i18n="a3">Vous validez un échantillon avant toute production en série, et nous contrôlons la marchandise avant le départ. À l'arrivée, inscrivez vos réserves sur le document de livraison avant de signer, et photographiez : sans réserve écrite, un recours contre le transporteur devient très difficile.</p></details>
+      <details><summary data-i18n="q4">Êtes-vous plus cher qu'un achat direct ?</summary><p data-i18n="a4">Notre devis est un prix tout compris, pas un prix d'usine auquel s'ajoutent des frais. Il couvre la consultation de plusieurs fabricants, le contrôle avant départ et le dossier d'export. Comparez sur le coût rendu chez vous, pas sur le prix sortie d'usine.</p></details>
+      <details><summary data-i18n="q5">Livrez-vous ailleurs qu'en Guinée ?</summary><p data-i18n="a5">Oui. La Guinée est notre marché principal, et nous étudions chaque demande pour les autres pays d'Afrique de l'Ouest. Nous livrons aussi des entreprises installées au Maroc.</p></details>
     </div>
+    <p class="faq-more"><a href="faq/" data-i18n="faqmore">Voir les 14 questions</a></p>
   </div>
 </section>
 
@@ -762,7 +765,7 @@ function phFail(img){
 const WA = "212696561451";
 const MAIL = "contact@eurafconsult.com";
 
-const EN = {mc3:"Packing before departure",
+const EN = {faqmore:"See all 14 questions",mc3:"Packing before departure",
   "duolead":"Production, marking, packing: the stages we follow on site, at the manufacturer's.",
   "ch1":"Your need",
   "ch2":"Quotation",
@@ -791,7 +794,6 @@ const EN = {mc3:"Packing before departure",
   g1:"Building and construction",g2:"Workwear and PPE",g2a:"Work uniforms",g2b:"Safety shoes",g2c:"Helmets and gloves",
   g3:"Food and agricultural products",g3a:"Fruit and vegetables",g3b:"Agricultural products",g3c:"Food products",
   g4:"And other sectors",g4p:"Equipment, industrial supplies, consumer goods: show us your products, we review every proposal.",
-  p_p:"Do you manufacture building materials or equipment? Euraf can become your distributor and export partner for Guinea and West Africa.",
   p1:"We present your products, catalogues and samples to construction companies, wholesalers and hardware stores.",
   p2:"We handle export: documents, freight forwarder and follow-up to the customer.",
   p3:"We report market needs and prices back to you.",
@@ -799,7 +801,7 @@ const EN = {mc3:"Packing before departure",
   c_1:"Tiles and sanitaryware",c_2:"Plasterboard and insulation",c_3:"Aluminium and PVC joinery",c_4:"Paint and waterproofing",c_5:"Electrical supplies and lighting",c_6:"Plumbing",c_7:"Hardware and tools",c_8:"Site equipment and PPE",
   p_cta:"Become a partner",more:"And much more, on request",c_9:"And any other building and finishing product",a2l7:"Finishing materials",nav6:"Suppliers",t4:"A manufacturer or brand",
 
-  nav0:"Our routes",nav1:"What we supply",nav2:"How it works",nav5:"Questions",nav4:"Contact",
+  nav0:"Our routes",nav2:"How it works",nav5:"Questions",nav4:"Contact",
   h1:"The right product, delivered to you.",
   lead:"Euraf Consult buys from verified manufacturers and resells to businesses, wholesalers and distributors. We inspect the goods and handle export. We also distribute manufacturers' products in West Africa. We start with Morocco, shipping to Guinea and West Africa.",
   cta1:"Request a quote on WhatsApp",cta2:"See what we supply",ormail:"or by email:",
@@ -827,19 +829,19 @@ const EN = {mc3:"Packing before departure",
   w1t:"You buy from Euraf",w1p:"One invoice, one contract, one contact. The factory, the freight and the customs are our business, not yours.",
   w2t:"Verified manufacturers",w2p:"We check each manufacturer's legal registration and visit its workshop before ordering.",
   w3t:"In Morocco and in Guinea",w3p:"Based in Casablanca, present in Conakry. A single contact, reachable on WhatsApp, from quote to delivery.",
-  s6t:"Who is behind Euraf",fq:"“I visit the workshops, compare prices and check the samples myself. My job is to make sure you receive exactly what you ordered.”",
-  frole:"Founder and managing director, Euraf Consult",fbio:"<p>Originally from Guinea, he grew up in a family that has run a construction and public works company for over 26 years. He knows first-hand what a site expects from a delivery: the deadlines, the right quantities, and what happens when the goods are not up to spec.</p><p>He came to Morocco as a student and stayed, spending years learning its industrial fabric - who manufactures what, at what price, with what consistency.</p><p>Euraf Consult grew out of both sides: knowing what West Africa needs, and knowing where to find it in Morocco.</p>",
+  s6t:"Who is behind Euraf",fq:"“We inspect every shipment before it leaves, and you approve a sample whenever goods are made to order.”",
+  frole:"Founder and managing director, Euraf Consult",fbio:"<p>Originally from Guinea, he grew up in a family that has run a construction and public works company for over 26 years. He knows first-hand what a site expects from a delivery: the deadlines, the right quantities, and what happens when the goods are not up to spec.</p><p>He came to Morocco as a student and stayed, spending years learning its industrial fabric - who manufactures what, at what price, with what consistency.</p><p>Euraf Consult grew out of both sides: knowing what West Africa needs, and knowing where to buy it in Morocco.</p>",
   s4t:"Our direction",vq:"To become a lasting supply partner for West Africa.",
   v1:"We start with trading: buy right, deliver to spec and keep our deadlines.",
   v2:"Next, we extend our sourcing to Turkey, China and Europe, for West Africa as well as Morocco.",
   v3:"In time, we aim to represent recognised brands on the Guinean market and open a warehouse and showroom in Conakry, to deliver faster and closer to our clients.",
   hz1:"Morocco",hz2:"Spain",hz3:"France",hz4:"Turkey",hz5:"China",
   s7t:"Frequently asked questions",
-  q1:"What is the minimum order quantity?",a1:"It depends on the product and the manufacturer. We state it clearly in every quote and look for a manufacturer that fits your volume.",
-  q2:"How does payment work?",a2:"Terms are written in every quote. Usually: a deposit with the order and the balance before shipment.",
-  q3:"What are the lead times?",a3:"They depend on the product, the quantity and the transport. We give you a written lead time with the quote, then keep you informed at every step.",
-  q4:"Can you put our logo on the uniforms?",a4:"Yes, embroidered or printed. You first approve a sample with your logo before production.",
-  q5:"Do you deliver outside Guinea?",a5:"Yes, we review every request for West Africa. We are also developing sourcing in Turkey, China and Europe, including for businesses based in Morocco.",
+  q1:"How do I ask for a price?",a1:"On WhatsApp or through the form, with the product, the approximate quantity, the delivery location and the lead time you need. A photo or a reference is enough to start, and we give you a reply date as soon as you ask.",
+  q2:"How does payment work?",a2:"By bank transfer or cheque, to Euraf Consult's account in Morocco: a deposit at the order, the balance before shipment. We accept no cash payment, so that every transaction stays traceable on both sides.",
+  q3:"What if the goods do not match?",a3:"You approve a sample before any production run, and we inspect the goods before departure. On arrival, write your reservations on the delivery document before signing, and take photographs: without written reservations, a claim against the carrier becomes very difficult.",
+  q4:"Are you more expensive than buying direct?",a4:"Our quotation is an all-in price, not a factory price with charges added on top. It covers consulting several manufacturers, the inspection before departure and the export file. Compare on the cost delivered to you, not on the ex-works price.",
+  q5:"Do you deliver outside Guinea?",a5:"Yes. Guinea is our main market, and we review every request for the other countries of West Africa. We also deliver to companies based in Morocco.",
   s5t:"Tell us what you need",s5p:"Fill in these few lines: your message opens in WhatsApp, ready to send.",
   l1:"Your name",l6:"You are",t1:"A business",t2:"A wholesaler",t3:"A distributor",l2:"Company",l3:"Sector",l4:"Delivery country",l5:"What you need",ph:"Product, quantity, deadline...",
   other:"Other",send:"Send on WhatsApp",sendmail:"Send by email",
