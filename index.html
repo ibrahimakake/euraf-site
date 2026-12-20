@@ -396,6 +396,8 @@ function phFail(img){
 </style>
 <link rel="stylesheet" href="assets/anim.css">
 <script src="assets/anim.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Euraf Consult SARL AU","alternateName":"Euraf Consult","url":"https://eurafconsult.com/","logo":"https://eurafconsult.com/assets/euraf-icon-512.png","description":"Négociant marocain : achat auprès de fabricants vérifiés, contrôle, export et livraison vers la Guinée et l'Afrique de l'Ouest.","email":"contact@eurafconsult.com","telephone":"+212696561451","foundingDate":"2021-12-09","address":{"@type":"PostalAddress","streetAddress":"26 Avenue Mers Sultan, 1er étage, appartement 3","addressLocality":"Casablanca","addressCountry":"MA"},"areaServed":[{"@type":"Country","name":"Guinée"},{"@type":"Country","name":"Maroc"}],"knowsLanguage":["fr","en"],"founder":{"@type":"Person","name":"Ibrahima Kake","jobTitle":"Fondateur et gérant"},"identifier":[{"@type":"PropertyValue","name":"ICE","value":"002933289000048"},{"@type":"PropertyValue","name":"RC","value":"525449"},{"@type":"PropertyValue","name":"IF","value":"51612673"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Comment demander un prix ?","acceptedAnswer":{"@type":"Answer","text":"Sur WhatsApp ou par le formulaire, avec le produit, la quantité approximative, le lieu de livraison et le délai souhaité. Une photo ou une référence suffit pour commencer, et nous vous donnons une date de réponse dès votre demande."}},{"@type":"Question","name":"Comment se passe le paiement ?","acceptedAnswer":{"@type":"Answer","text":"Par virement bancaire ou par chèque, sur le compte d'Euraf Consult au Maroc : un acompte à la commande, le solde avant expédition. Nous n'acceptons aucun règlement en espèces, pour que chaque opération reste traçable des deux côtés."}},{"@type":"Question","name":"Et si la marchandise ne correspond pas ?","acceptedAnswer":{"@type":"Answer","text":"Vous validez un échantillon avant toute production en série, et nous contrôlons la marchandise avant le départ. À l'arrivée, inscrivez vos réserves sur le document de livraison avant de signer, et photographiez : sans réserve écrite, un recours contre le transporteur devient très difficile."}},{"@type":"Question","name":"Êtes-vous plus cher qu'un achat direct ?","acceptedAnswer":{"@type":"Answer","text":"Notre devis est un prix tout compris, pas un prix d'usine auquel s'ajoutent des frais. Il couvre la consultation de plusieurs fabricants, le contrôle avant départ et le dossier d'export. Comparez sur le coût rendu chez vous, pas sur le prix sortie d'usine."}},{"@type":"Question","name":"Livrez-vous ailleurs qu'en Guinée ?","acceptedAnswer":{"@type":"Answer","text":"Oui. La Guinée est notre marché principal, et nous étudions chaque demande pour les autres pays d'Afrique de l'Ouest. Nous livrons aussi des entreprises installées au Maroc."}}]}</script>
 </head>
 <body>
 
@@ -801,8 +803,7 @@ const EN = {faqmore:"See all 14 questions",mc3:"Packing before departure",
   c_1:"Tiles and sanitaryware",c_2:"Plasterboard and insulation",c_3:"Aluminium and PVC joinery",c_4:"Paint and waterproofing",c_5:"Electrical supplies and lighting",c_6:"Plumbing",c_7:"Hardware and tools",c_8:"Site equipment and PPE",
   p_cta:"Become a partner",more:"And much more, on request",c_9:"And any other building and finishing product",a2l7:"Finishing materials",nav6:"Suppliers",t4:"A manufacturer or brand",
 
-  nav0:"Our routes",nav2:"How it works",nav5:"Questions",nav4:"Contact",
-  h1:"The right product, delivered to you.",
+  nav0:"Our routes",nav2:"How it works",nav5:"Questions",h1:"The right product, delivered to you.",
   lead:"Euraf Consult buys from verified manufacturers and resells to businesses, wholesalers and distributors. We inspect the goods and handle export. We also distribute manufacturers' products in West Africa. We start with Morocco, shipping to Guinea and West Africa.",
   cta1:"Request a quote on WhatsApp",cta2:"See what we supply",ormail:"or by email:",
   f1:"Moroccan company registered since 2021",f2:"Office in Casablanca",f3:"Contact in Guinea",f4:"We answer in French and English",
@@ -849,7 +850,7 @@ const EN = {faqmore:"See all 14 questions",mc3:"Packing before departure",
   leg1:"Registered office: 26 Avenue Mers Sultan, Casablanca.",
   need:"Please fill in your name and what you need."
 };
-const FR = {need:"Indiquez votre nom et ce qu'il vous faut."};
+const FR = {};
 document.querySelectorAll("[data-i18n]").forEach(el=>{FR[el.dataset.i18n] ??= el.innerHTML});
 document.querySelectorAll("[data-i18n-ph]").forEach(el=>{FR[el.dataset.i18nPh] = el.placeholder});
 
