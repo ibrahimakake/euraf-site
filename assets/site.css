@@ -88,3 +88,7 @@ footer .brand b{color:var(--white)}
 .flinks{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:flex-start}
 .flinks a{color:#AFC0D6;text-decoration:none}
 .flinks a:hover{color:var(--white);text-decoration:underline}
+
+.fcontact{display:grid;gap:4px;align-content:start}
+.fcontact a{color:#AFC0D6;text-decoration:none}
+.fcontact a:hover{color:var(--white);text-decoration:underline}

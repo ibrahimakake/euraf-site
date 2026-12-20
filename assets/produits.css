@@ -81,3 +81,6 @@
 .fam-card span{font-size:14px;color:var(--steel);line-height:1.45}
 @media (max-width:860px){.fams{grid-template-columns:1fr 1fr}}
 @media (max-width:480px){.fams{grid-template-columns:1fr}}
+
+.quote .or-mail{flex-basis:100%;margin:4px 0 0;font-size:14.5px;color:#C9D5E4}
+.quote .or-mail a{color:#fff;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(255,255,255,.45)}
