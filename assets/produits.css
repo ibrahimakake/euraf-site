@@ -84,3 +84,6 @@
 
 .quote .or-mail{flex-basis:100%;margin:4px 0 0;font-size:14.5px;color:#C9D5E4}
 .quote .or-mail a{color:#fff;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(255,255,255,.45)}
+
+.phero .posi{margin:10px 0 0;font-size:15px;color:#C9D5E4;max-width:62ch}
+@media(max-width:700px){.phero .posi{font-size:14.5px}}
